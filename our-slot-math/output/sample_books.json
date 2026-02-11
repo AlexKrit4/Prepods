@@ -1,0 +1,10297 @@
+[
+  {
+    "id": 1,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H3"
+            }
+          ]
+        ],
+        "positions": [
+          25,
+          8,
+          2,
+          39,
+          41
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 2,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "SC"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "SC"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            }
+          ]
+        ],
+        "positions": [
+          4,
+          4,
+          29,
+          6,
+          34
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 2,
+        "scatterPositions": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 3,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H3"
+            }
+          ]
+        ],
+        "positions": [
+          39,
+          29,
+          11,
+          31,
+          41
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 2,
+        "scatterPositions": [
+          [
+            0,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 4,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            }
+          ]
+        ],
+        "positions": [
+          23,
+          22,
+          20,
+          27,
+          7
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 5,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H1"
+            }
+          ]
+        ],
+        "positions": [
+          10,
+          27,
+          34,
+          36,
+          40
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            4,
+            1
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 6,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "SC"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L4"
+            }
+          ]
+        ],
+        "positions": [
+          1,
+          41,
+          33,
+          20,
+          18
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 7,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L2"
+            }
+          ]
+        ],
+        "positions": [
+          30,
+          10,
+          25,
+          28,
+          13
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 8,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H3"
+            }
+          ]
+        ],
+        "positions": [
+          15,
+          37,
+          35,
+          11,
+          1
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 9,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L2"
+            }
+          ]
+        ],
+        "positions": [
+          24,
+          40,
+          33,
+          25,
+          16
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 10,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H3"
+            }
+          ]
+        ],
+        "positions": [
+          25,
+          0,
+          4,
+          26,
+          41
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 2,
+        "scatterPositions": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 11,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H4"
+            }
+          ]
+        ],
+        "positions": [
+          15,
+          26,
+          19,
+          32,
+          25
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 12,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ]
+        ],
+        "positions": [
+          2,
+          6,
+          19,
+          40,
+          15
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 13,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            }
+          ]
+        ],
+        "positions": [
+          22,
+          7,
+          38,
+          30,
+          7
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 14,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H2"
+            }
+          ]
+        ],
+        "positions": [
+          22,
+          18,
+          23,
+          23,
+          37
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 15,
+    "payoutMultiplier": 0.335,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H2"
+            }
+          ]
+        ],
+        "positions": [
+          6,
+          36,
+          12,
+          9,
+          9
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 34
+      },
+      {
+        "index": 2,
+        "type": "waysWin",
+        "ways": 1,
+        "symbol": "L1",
+        "count": 3,
+        "payout": 34,
+        "positions": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "index": 3,
+        "type": "finalWin",
+        "amount": 34
+      }
+    ],
+    "baseGameWins": 0.335,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 16,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            }
+          ]
+        ],
+        "positions": [
+          31,
+          22,
+          13,
+          36,
+          7
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 17,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H5"
+            }
+          ]
+        ],
+        "positions": [
+          4,
+          37,
+          36,
+          10,
+          21
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 18,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "SC"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H1"
+            }
+          ]
+        ],
+        "positions": [
+          41,
+          25,
+          29,
+          20,
+          4
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 19,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L2"
+            }
+          ]
+        ],
+        "positions": [
+          39,
+          19,
+          24,
+          17,
+          13
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 20,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H1"
+            }
+          ]
+        ],
+        "positions": [
+          41,
+          12,
+          21,
+          22,
+          4
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 21,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "SC"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H2"
+            }
+          ]
+        ],
+        "positions": [
+          0,
+          17,
+          1,
+          6,
+          9
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 22,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "SC"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L5"
+            }
+          ]
+        ],
+        "positions": [
+          37,
+          17,
+          9,
+          12,
+          33
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 23,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L4"
+            }
+          ]
+        ],
+        "positions": [
+          5,
+          23,
+          22,
+          16,
+          5
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 24,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L4"
+            }
+          ]
+        ],
+        "positions": [
+          33,
+          13,
+          21,
+          16,
+          24
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 25,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L5"
+            }
+          ]
+        ],
+        "positions": [
+          17,
+          34,
+          26,
+          37,
+          17
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 26,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H3"
+            }
+          ]
+        ],
+        "positions": [
+          21,
+          35,
+          22,
+          9,
+          1
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 27,
+    "payoutMultiplier": 0.268,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "SC"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H2"
+            }
+          ]
+        ],
+        "positions": [
+          3,
+          41,
+          2,
+          41,
+          11
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 27
+      },
+      {
+        "index": 2,
+        "type": "waysWin",
+        "ways": 1,
+        "symbol": "L5",
+        "count": 3,
+        "payout": 27,
+        "positions": [
+          0,
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "index": 3,
+        "type": "finalWin",
+        "amount": 27
+      }
+    ],
+    "baseGameWins": 0.268,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 28,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L1"
+            }
+          ]
+        ],
+        "positions": [
+          15,
+          35,
+          7,
+          9,
+          28
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 29,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L2"
+            }
+          ]
+        ],
+        "positions": [
+          11,
+          18,
+          15,
+          20,
+          3
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 30,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L4"
+            }
+          ]
+        ],
+        "positions": [
+          18,
+          32,
+          23,
+          37,
+          24
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 31,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H2"
+            }
+          ]
+        ],
+        "positions": [
+          15,
+          2,
+          6,
+          26,
+          11
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 32,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L1"
+            }
+          ]
+        ],
+        "positions": [
+          38,
+          15,
+          19,
+          26,
+          28
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 33,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H4"
+            }
+          ]
+        ],
+        "positions": [
+          6,
+          39,
+          15,
+          21,
+          8
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 34,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ]
+        ],
+        "positions": [
+          32,
+          11,
+          10,
+          31,
+          22
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 35,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "SC"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H3"
+            }
+          ]
+        ],
+        "positions": [
+          10,
+          30,
+          31,
+          1,
+          1
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 36,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ]
+        ],
+        "positions": [
+          34,
+          37,
+          41,
+          7,
+          15
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 37,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H5"
+            }
+          ]
+        ],
+        "positions": [
+          25,
+          9,
+          21,
+          1,
+          21
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 38,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "SC"
+            }
+          ],
+          [
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "SC"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            }
+          ]
+        ],
+        "positions": [
+          37,
+          1,
+          31,
+          4,
+          2
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": true,
+        "scatterCount": 3,
+        "scatterPositions": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "bonusTriggered",
+        "freeSpins": 7,
+        "lockedReels": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "index": 3,
+        "type": "bonusReveal",
+        "spinNum": 1,
+        "board": [
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L5"
+            }
+          ]
+        ],
+        "positions": [
+          28,
+          30,
+          23,
+          19,
+          33
+        ]
+      },
+      {
+        "index": 4,
+        "type": "bonusSpinTotal",
+        "spinNum": 1,
+        "amount": 0
+      },
+      {
+        "index": 5,
+        "type": "bonusReveal",
+        "spinNum": 2,
+        "board": [
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L2"
+            }
+          ]
+        ],
+        "positions": [
+          27,
+          3,
+          21,
+          12,
+          16
+        ]
+      },
+      {
+        "index": 6,
+        "type": "bonusSpinTotal",
+        "spinNum": 2,
+        "amount": 0
+      },
+      {
+        "index": 7,
+        "type": "bonusReveal",
+        "spinNum": 3,
+        "board": [
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            }
+          ]
+        ],
+        "positions": [
+          9,
+          37,
+          7,
+          35,
+          7
+        ]
+      },
+      {
+        "index": 8,
+        "type": "bonusWaysWin",
+        "spinNum": 3,
+        "ways": 1,
+        "symbol": "H2",
+        "count": 3,
+        "payout": 72,
+        "positions": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "index": 9,
+        "type": "bonusSpinTotal",
+        "spinNum": 3,
+        "amount": 72
+      },
+      {
+        "index": 10,
+        "type": "bonusReveal",
+        "spinNum": 4,
+        "board": [
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            }
+          ]
+        ],
+        "positions": [
+          15,
+          31,
+          27,
+          21,
+          6
+        ]
+      },
+      {
+        "index": 11,
+        "type": "bonusSpinTotal",
+        "spinNum": 4,
+        "amount": 0
+      },
+      {
+        "index": 12,
+        "type": "bonusReveal",
+        "spinNum": 5,
+        "board": [
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L2"
+            }
+          ]
+        ],
+        "positions": [
+          33,
+          36,
+          1,
+          12,
+          13
+        ]
+      },
+      {
+        "index": 13,
+        "type": "bonusWaysWin",
+        "spinNum": 5,
+        "ways": 1,
+        "symbol": "H1",
+        "count": 3,
+        "payout": 90,
+        "positions": [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "index": 14,
+        "type": "bonusSpinTotal",
+        "spinNum": 5,
+        "amount": 90
+      },
+      {
+        "index": 15,
+        "type": "bonusReveal",
+        "spinNum": 6,
+        "board": [
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H3"
+            }
+          ]
+        ],
+        "positions": [
+          28,
+          23,
+          7,
+          29,
+          41
+        ]
+      },
+      {
+        "index": 16,
+        "type": "bonusSpinTotal",
+        "spinNum": 6,
+        "amount": 0
+      },
+      {
+        "index": 17,
+        "type": "bonusReveal",
+        "spinNum": 7,
+        "board": [
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "SC"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L1"
+            }
+          ]
+        ],
+        "positions": [
+          37,
+          1,
+          39,
+          28,
+          26
+        ]
+      },
+      {
+        "index": 18,
+        "type": "bonusSpinTotal",
+        "spinNum": 7,
+        "amount": 0
+      },
+      {
+        "index": 19,
+        "type": "bonusTotal",
+        "amount": 162
+      },
+      {
+        "index": 20,
+        "type": "finalWin",
+        "amount": 162
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 1.62,
+    "bonusTriggered": true,
+    "freeSpinsAwarded": 7,
+    "bonusSpinPayouts": 1.62
+  },
+  {
+    "id": 39,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L2"
+            }
+          ]
+        ],
+        "positions": [
+          38,
+          37,
+          11,
+          20,
+          16
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 40,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L4"
+            }
+          ]
+        ],
+        "positions": [
+          35,
+          2,
+          9,
+          16,
+          24
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 41,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L3"
+            }
+          ]
+        ],
+        "positions": [
+          2,
+          25,
+          9,
+          30,
+          30
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 42,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            }
+          ]
+        ],
+        "positions": [
+          2,
+          17,
+          7,
+          39,
+          6
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 43,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H4"
+            }
+          ]
+        ],
+        "positions": [
+          2,
+          32,
+          8,
+          4,
+          8
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 44,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "SC"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H3"
+            }
+          ]
+        ],
+        "positions": [
+          8,
+          41,
+          32,
+          41,
+          41
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 2,
+        "scatterPositions": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 45,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H4"
+            }
+          ]
+        ],
+        "positions": [
+          20,
+          34,
+          26,
+          36,
+          8
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 46,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ]
+        ],
+        "positions": [
+          26,
+          21,
+          1,
+          2,
+          0
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 47,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H2"
+            }
+          ]
+        ],
+        "positions": [
+          35,
+          0,
+          8,
+          14,
+          9
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 48,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L5"
+            }
+          ]
+        ],
+        "positions": [
+          12,
+          37,
+          1,
+          26,
+          17
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 49,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L2"
+            }
+          ]
+        ],
+        "positions": [
+          26,
+          3,
+          18,
+          2,
+          16
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 50,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ]
+        ],
+        "positions": [
+          9,
+          35,
+          36,
+          19,
+          22
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 51,
+    "payoutMultiplier": 13.4,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            }
+          ]
+        ],
+        "positions": [
+          16,
+          6,
+          19,
+          8,
+          6
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 1340
+      },
+      {
+        "index": 2,
+        "type": "waysWin",
+        "ways": 2,
+        "symbol": "H2",
+        "count": 4,
+        "payout": 1340,
+        "positions": [
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "index": 3,
+        "type": "finalWin",
+        "amount": 1340
+      }
+    ],
+    "baseGameWins": 13.4,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 52,
+    "payoutMultiplier": 1.675,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L5"
+            }
+          ]
+        ],
+        "positions": [
+          20,
+          24,
+          7,
+          25,
+          10
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 168
+      },
+      {
+        "index": 2,
+        "type": "waysWin",
+        "ways": 1,
+        "symbol": "L1",
+        "count": 4,
+        "payout": 168,
+        "positions": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "index": 3,
+        "type": "finalWin",
+        "amount": 168
+      }
+    ],
+    "baseGameWins": 1.675,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 53,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H4"
+            }
+          ]
+        ],
+        "positions": [
+          8,
+          32,
+          35,
+          26,
+          25
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 54,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H4"
+            }
+          ]
+        ],
+        "positions": [
+          2,
+          1,
+          27,
+          32,
+          25
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 55,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "SC"
+            }
+          ]
+        ],
+        "positions": [
+          1,
+          40,
+          33,
+          23,
+          39
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            4,
+            2
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 56,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L5"
+            }
+          ]
+        ],
+        "positions": [
+          19,
+          4,
+          5,
+          12,
+          10
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 57,
+    "payoutMultiplier": 0.268,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L4"
+            }
+          ]
+        ],
+        "positions": [
+          3,
+          9,
+          18,
+          2,
+          24
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 27
+      },
+      {
+        "index": 2,
+        "type": "waysWin",
+        "ways": 1,
+        "symbol": "L3",
+        "count": 3,
+        "payout": 27,
+        "positions": [
+          2,
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "index": 3,
+        "type": "finalWin",
+        "amount": 27
+      }
+    ],
+    "baseGameWins": 0.268,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 58,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            }
+          ]
+        ],
+        "positions": [
+          3,
+          1,
+          9,
+          31,
+          12
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 59,
+    "payoutMultiplier": 0.268,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H2"
+            }
+          ]
+        ],
+        "positions": [
+          21,
+          39,
+          40,
+          16,
+          9
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 27
+      },
+      {
+        "index": 2,
+        "type": "waysWin",
+        "ways": 1,
+        "symbol": "L5",
+        "count": 3,
+        "payout": 27,
+        "positions": [
+          2,
+          2,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "index": 3,
+        "type": "finalWin",
+        "amount": 27
+      }
+    ],
+    "baseGameWins": 0.268,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 60,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "SC"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            }
+          ]
+        ],
+        "positions": [
+          37,
+          33,
+          8,
+          13,
+          38
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 61,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H5"
+            }
+          ]
+        ],
+        "positions": [
+          8,
+          39,
+          17,
+          7,
+          23
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 62,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L2"
+            }
+          ]
+        ],
+        "positions": [
+          6,
+          11,
+          36,
+          23,
+          3
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 63,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H5"
+            }
+          ]
+        ],
+        "positions": [
+          39,
+          5,
+          7,
+          11,
+          21
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 64,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "SC"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L5"
+            }
+          ]
+        ],
+        "positions": [
+          4,
+          13,
+          30,
+          37,
+          10
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 65,
+    "payoutMultiplier": 3.35,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H1"
+            }
+          ]
+        ],
+        "positions": [
+          1,
+          8,
+          3,
+          12,
+          4
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 335
+      },
+      {
+        "index": 2,
+        "type": "waysWin",
+        "ways": 1,
+        "symbol": "H4",
+        "count": 4,
+        "payout": 335,
+        "positions": [
+          1,
+          0,
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "index": 3,
+        "type": "finalWin",
+        "amount": 335
+      }
+    ],
+    "baseGameWins": 3.35,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 66,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L2"
+            }
+          ]
+        ],
+        "positions": [
+          28,
+          23,
+          12,
+          15,
+          3
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 67,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            }
+          ]
+        ],
+        "positions": [
+          31,
+          15,
+          28,
+          5,
+          38
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 68,
+    "payoutMultiplier": 5.025,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L4"
+            }
+          ]
+        ],
+        "positions": [
+          11,
+          13,
+          22,
+          33,
+          5
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 503
+      },
+      {
+        "index": 2,
+        "type": "waysWin",
+        "ways": 1,
+        "symbol": "H3",
+        "count": 4,
+        "payout": 503,
+        "positions": [
+          2,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "index": 3,
+        "type": "finalWin",
+        "amount": 503
+      }
+    ],
+    "baseGameWins": 5.025,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 69,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            }
+          ]
+        ],
+        "positions": [
+          15,
+          38,
+          40,
+          38,
+          34
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 70,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H3"
+            }
+          ]
+        ],
+        "positions": [
+          16,
+          40,
+          20,
+          40,
+          27
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 71,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "SC"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H2"
+            }
+          ]
+        ],
+        "positions": [
+          37,
+          27,
+          21,
+          13,
+          29
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 72,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L3"
+            }
+          ]
+        ],
+        "positions": [
+          15,
+          13,
+          9,
+          22,
+          30
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 73,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L5"
+            }
+          ]
+        ],
+        "positions": [
+          4,
+          5,
+          38,
+          34,
+          33
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 74,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H1"
+            }
+          ]
+        ],
+        "positions": [
+          35,
+          8,
+          19,
+          15,
+          40
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            4,
+            1
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 75,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H1"
+            }
+          ]
+        ],
+        "positions": [
+          17,
+          32,
+          28,
+          12,
+          31
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 76,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            }
+          ]
+        ],
+        "positions": [
+          19,
+          30,
+          11,
+          32,
+          6
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 77,
+    "payoutMultiplier": 6.7,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            }
+          ]
+        ],
+        "positions": [
+          23,
+          27,
+          40,
+          29,
+          34
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 670
+      },
+      {
+        "index": 2,
+        "type": "waysWin",
+        "ways": 1,
+        "symbol": "L5",
+        "count": 5,
+        "payout": 670,
+        "positions": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "index": 3,
+        "type": "finalWin",
+        "amount": 670
+      }
+    ],
+    "baseGameWins": 6.7,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 78,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H4"
+            }
+          ]
+        ],
+        "positions": [
+          2,
+          11,
+          7,
+          31,
+          8
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 79,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ]
+        ],
+        "positions": [
+          13,
+          25,
+          22,
+          41,
+          0
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 80,
+    "payoutMultiplier": 0.67,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            }
+          ]
+        ],
+        "positions": [
+          24,
+          32,
+          16,
+          22,
+          12
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 67
+      },
+      {
+        "index": 2,
+        "type": "waysWin",
+        "ways": 1,
+        "symbol": "H5",
+        "count": 3,
+        "payout": 67,
+        "positions": [
+          0,
+          1,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "index": 3,
+        "type": "finalWin",
+        "amount": 67
+      }
+    ],
+    "baseGameWins": 0.67,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 81,
+    "payoutMultiplier": 0.67,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L4"
+            }
+          ]
+        ],
+        "positions": [
+          21,
+          19,
+          5,
+          17,
+          24
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 67
+      },
+      {
+        "index": 2,
+        "type": "waysWin",
+        "ways": 1,
+        "symbol": "H5",
+        "count": 3,
+        "payout": 67,
+        "positions": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "index": 3,
+        "type": "finalWin",
+        "amount": 67
+      }
+    ],
+    "baseGameWins": 0.67,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 82,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H2"
+            }
+          ]
+        ],
+        "positions": [
+          21,
+          13,
+          39,
+          25,
+          37
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 83,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L2"
+            }
+          ]
+        ],
+        "positions": [
+          12,
+          34,
+          22,
+          23,
+          13
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 84,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            }
+          ]
+        ],
+        "positions": [
+          22,
+          24,
+          15,
+          39,
+          12
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 85,
+    "payoutMultiplier": 100.5,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "SC"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H1"
+            }
+          ]
+        ],
+        "positions": [
+          31,
+          1,
+          2,
+          6,
+          4
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 2,
+        "scatterPositions": [
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 10050
+      },
+      {
+        "index": 2,
+        "type": "waysWin",
+        "ways": 2,
+        "symbol": "H1",
+        "count": 5,
+        "payout": 10050,
+        "positions": [
+          1,
+          2,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "index": 3,
+        "type": "finalWin",
+        "amount": 10050
+      }
+    ],
+    "baseGameWins": 100.5,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 86,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            }
+          ]
+        ],
+        "positions": [
+          9,
+          20,
+          3,
+          24,
+          38
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 87,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H3"
+            }
+          ]
+        ],
+        "positions": [
+          12,
+          29,
+          33,
+          38,
+          1
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 88,
+    "payoutMultiplier": 1.675,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L2"
+            }
+          ]
+        ],
+        "positions": [
+          8,
+          1,
+          0,
+          23,
+          16
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 168
+      },
+      {
+        "index": 2,
+        "type": "waysWin",
+        "ways": 1,
+        "symbol": "H1",
+        "count": 3,
+        "payout": 168,
+        "positions": [
+          0,
+          2,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "index": 3,
+        "type": "finalWin",
+        "amount": 168
+      }
+    ],
+    "baseGameWins": 1.675,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 89,
+    "payoutMultiplier": 2.01,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L5"
+            }
+          ]
+        ],
+        "positions": [
+          26,
+          10,
+          6,
+          41,
+          33
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 201
+      },
+      {
+        "index": 2,
+        "type": "waysWin",
+        "ways": 2,
+        "symbol": "H3",
+        "count": 3,
+        "payout": 201,
+        "positions": [
+          0,
+          2,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "index": 3,
+        "type": "finalWin",
+        "amount": 201
+      }
+    ],
+    "baseGameWins": 2.01,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 90,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "SC"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L4"
+            }
+          ]
+        ],
+        "positions": [
+          24,
+          29,
+          30,
+          21,
+          18
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 91,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L4"
+            }
+          ]
+        ],
+        "positions": [
+          10,
+          25,
+          28,
+          33,
+          18
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 92,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H1"
+            }
+          ]
+        ],
+        "positions": [
+          30,
+          27,
+          32,
+          5,
+          4
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 93,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H3"
+            }
+          ]
+        ],
+        "positions": [
+          9,
+          14,
+          8,
+          35,
+          27
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 94,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H2"
+            }
+          ]
+        ],
+        "positions": [
+          30,
+          25,
+          39,
+          16,
+          9
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 95,
+    "payoutMultiplier": 13.4,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "SC"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            }
+          ]
+        ],
+        "positions": [
+          16,
+          1,
+          10,
+          17,
+          34
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 1340
+      },
+      {
+        "index": 2,
+        "type": "waysWin",
+        "ways": 2,
+        "symbol": "H2",
+        "count": 4,
+        "payout": 1340,
+        "positions": [
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "index": 3,
+        "type": "finalWin",
+        "amount": 1340
+      }
+    ],
+    "baseGameWins": 13.4,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 96,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "L4"
+            }
+          ]
+        ],
+        "positions": [
+          9,
+          13,
+          38,
+          12,
+          5
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 97,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L1"
+            },
+            {
+              "name": "L2"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L4"
+            }
+          ]
+        ],
+        "positions": [
+          15,
+          36,
+          19,
+          1,
+          24
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 98,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            },
+            {
+              "name": "SC"
+            }
+          ],
+          [
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L3"
+            },
+            {
+              "name": "L4"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H1"
+            }
+          ]
+        ],
+        "positions": [
+          37,
+          29,
+          19,
+          33,
+          12
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 99,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H4"
+            },
+            {
+              "name": "H2"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "L5"
+            }
+          ],
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H3"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "L2"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "H1"
+            }
+          ],
+          [
+            {
+              "name": "L5"
+            },
+            {
+              "name": "L4"
+            },
+            {
+              "name": "L3"
+            }
+          ]
+        ],
+        "positions": [
+          16,
+          39,
+          12,
+          16,
+          19
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 0,
+        "scatterPositions": []
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  },
+  {
+    "id": 100,
+    "payoutMultiplier": 0,
+    "events": [
+      {
+        "index": 0,
+        "type": "reveal",
+        "board": [
+          [
+            {
+              "name": "L1"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "H3"
+            },
+            {
+              "name": "L2"
+            },
+            {
+              "name": "H3"
+            }
+          ],
+          [
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H1"
+            },
+            {
+              "name": "H5"
+            }
+          ],
+          [
+            {
+              "name": "L3"
+            },
+            {
+              "name": "H2"
+            },
+            {
+              "name": "L1"
+            }
+          ],
+          [
+            {
+              "name": "H2"
+            },
+            {
+              "name": "H5"
+            },
+            {
+              "name": "SC"
+            }
+          ]
+        ],
+        "positions": [
+          20,
+          12,
+          16,
+          24,
+          39
+        ],
+        "gameType": "basegame",
+        "bonusTriggered": false,
+        "scatterCount": 1,
+        "scatterPositions": [
+          [
+            4,
+            2
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "type": "setTotalWin",
+        "amount": 0
+      },
+      {
+        "index": 2,
+        "type": "finalWin",
+        "amount": 0
+      }
+    ],
+    "baseGameWins": 0,
+    "bonusGameWins": 0,
+    "bonusTriggered": false,
+    "freeSpinsAwarded": 0,
+    "bonusSpinPayouts": 0
+  }
+]
